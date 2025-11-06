@@ -1,0 +1,248 @@
+Enter the API key:API key verified successfully!
+⚠️A new version of Keploy Enterprise v2.19.48 is available. Do you want to install it(y/n)?
+Update canceled.
+
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▒[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▀[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▌[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▌[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▀[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m▌[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m
+[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m▓[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m▌[0m[38;5;208m▓[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m
+[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▀[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m
+[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m▓[0m[38;5;226m▌[0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m
+[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m▓[0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202mE[0m[38;5;202mN[0m[38;5;202mT[0m[38;5;202mE[0m[38;5;202mR[0m[38;5;202mP[0m[38;5;202mR[0m[38;5;202mI[0m[38;5;202mS[0m[38;5;202mE[0m[38;5;202m [0m[38;5;202mE[0m[38;5;202mD[0m[38;5;202mI[0m[38;5;202mT[0m[38;5;202mI[0m[38;5;202mO[0m[38;5;202mN[0m
+
+Keploy Enterprise: allen-testing-v2
+
+🐰 Keploy: 2025-11-06T17:27:22.631707+05:30 	[34mINFO[0m	Starting keploy in docker with image	{"image:": "docker.io/keploy/enterprise:vallen-testing-v2"}
+🐰 Keploy: 2025-11-06T17:27:22.654259+05:30 	[34mINFO[0m	Starting keploy in docker with default context, as that is the current context.
+🐰 Keploy: 2025-11-06T17:27:22.668387+05:30 	[34mINFO[0m	volume already exists with the same options	{"volume": "debugfs"}
+Unable to find image 'keploy/enterprise:vallen-testing-v2' locally
+vallen-testing-v2: Pulling from keploy/enterprise
+d15256c38d2a: Pulling fs layer
+825e7ec52a19: Pulling fs layer
+0280c6b13024: Pulling fs layer
+5c0f12898181: Pulling fs layer
+dfe2900f8546: Pulling fs layer
+6df7eeffd3e6: Pulling fs layer
+26e38b0db603: Pulling fs layer
+d15256c38d2a: Download complete
+26e38b0db603: Download complete
+6df7eeffd3e6: Download complete
+825e7ec52a19: Download complete
+825e7ec52a19: Pull complete
+5c0f12898181: Download complete
+dfe2900f8546: Download complete
+0280c6b13024: Download complete
+0280c6b13024: Pull complete
+5c0f12898181: Pull complete
+d15256c38d2a: Pull complete
+26e38b0db603: Pull complete
+6df7eeffd3e6: Pull complete
+dfe2900f8546: Pull complete
+Digest: sha256:84c3d153633124c65cb54a37b8d2e7c7503fbc402ee2bf85057534438e18ffdc
+Status: Downloaded newer image for keploy/enterprise:vallen-testing-v2
+API key verified successfully!
+🐰 Keploy: 2025-11-06T11:57:42.081794674Z 	[34mINFO[0m	detected that Keploy is running in a docker container
+🐰 Keploy: 2025-11-06T11:57:42.081956591Z 	[33mWARN[0m	buildDelay is set to 30, incase your docker container takes more time to build use --buildDelay to set custom delay
+🐰 Keploy: 2025-11-06T11:57:42.082025674Z 	[34mINFO[0m	Example usage: keploy record -c "docker-compose up --build" --buildDelay 35
+🐰 Keploy: 2025-11-06T11:57:42.082575799Z 	[33mWARN[0m	Delay is set to 5 seconds, incase your app takes more time to start use --delay to set custom delay
+🐰 Keploy: 2025-11-06T11:57:42.082716133Z 	[34mINFO[0m	Example usage: keploy test -c "docker run -p 8080:8080 --network myNetworkName myApplicationImageName" --delay 6
+🐰 Keploy: 2025-11-06T11:57:42.084812883Z 	[33mWARN[0m	failed to detect language, skipping coverage caluclation. please use --language to manually set the language
+🐰 Keploy: 2025-11-06T11:57:42.084906216Z 	[34mINFO[0m	setting up app	{"keployContainer": "keploy-v2"}
+🐰 Keploy: 2025-11-06T11:57:42.084984674Z 	[34mINFO[0m	trying to inject network:keploy-network to the keploy container
+🐰 Keploy: 2025-11-06T11:57:42.112379549Z 	[34mINFO[0m	Successfully injected network to the keploy container	{"Keploy container": "keploy-v2", "appNetwork": "keploy-network", "keploy container ip": "172.18.0.2"}
+🐰 Keploy: 2025-11-06T11:57:43.705268342Z 	[34mINFO[0m	keploy initialized and probes added to the kernel.
+🐰 Keploy: 2025-11-06T11:57:44.069047009Z 	[34mINFO[0m	starting UDP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:57:44.069070925Z 	[34mINFO[0m	starting TCP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:57:44.0816868Z 	[34mINFO[0m	Keploy has taken control of the DNS resolution mechanism, your application may misbehave if you have provided wrong domain name in your application code.
+🐰 Keploy: 2025-11-06T11:57:44.081781092Z 	[34mINFO[0m	Proxy started at port:16789
+🐰 Keploy: 2025-11-06T11:57:44.082941592Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-0][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:57:44.0885593Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+2025/11/06 11:57:45 API 1 (Caller) listening on :8080...
+🐰 Keploy: 2025-11-06T11:57:50.101495928Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-0][0;25;0m"}
+2025/11/06 11:57:50 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:57:50.136400053Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-0][0m", "passed": "[32m[true][0m"}
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-0[0m[32m[1m"[0m
+	Total tests: [34m[1m1[0m
+	Total test passed: [34m[1m1[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m6.05 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:57:51.392446054Z 	[34mINFO[0m	proxy stopped...
+🐰 Keploy: 2025-11-06T11:57:51.665114346Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "8429d5c5-5554-470b-88b7-3f98d7397153"}
+🐰 Keploy: 2025-11-06T11:57:52.035260387Z 	[34mINFO[0m	eBPF resources released successfully...
+🐰 Keploy: 2025-11-06T11:57:52.035648012Z 	[34mINFO[0m	Reloading hooks for test set	{"testSet": "test-set-1", "testSetIndex": 2, "totalTestSets": 4}
+🐰 Keploy: 2025-11-06T11:57:52.035887887Z 	[34mINFO[0m	setting up app	{"keployContainer": "keploy-v2"}
+🐰 Keploy: 2025-11-06T11:57:52.036169846Z 	[34mINFO[0m	trying to inject network:keploy-network to the keploy container
+🐰 Keploy: 2025-11-06T11:57:52.063387179Z 	[34mINFO[0m	Successfully injected network to the keploy container	{"Keploy container": "keploy-v2", "appNetwork": "keploy-network", "keploy container ip": "172.18.0.2"}
+🐰 Keploy: 2025-11-06T11:57:53.036656305Z 	[34mINFO[0m	keploy initialized and probes added to the kernel.
+🐰 Keploy: 2025-11-06T11:57:53.294492638Z 	[34mINFO[0m	starting UDP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:57:53.294515596Z 	[34mINFO[0m	starting TCP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:57:53.294634846Z 	[34mINFO[0m	Keploy has taken control of the DNS resolution mechanism, your application may misbehave if you have provided wrong domain name in your application code.
+🐰 Keploy: 2025-11-06T11:57:53.294866555Z 	[34mINFO[0m	Proxy started at port:16789
+🐰 Keploy: 2025-11-06T11:57:53.295041513Z 	[34mINFO[0m	Successfully reloaded hooks for test set	{"testSet": "test-set-1", "newAppID": 0}
+🐰 Keploy: 2025-11-06T11:57:53.29542893Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-1][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:57:53.298210763Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+2025/11/06 11:57:54 API 1 (Caller) listening on :8080...
+🐰 Keploy: 2025-11-06T11:57:59.316054293Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-1][0;25;0m"}
+2025/11/06 11:57:59 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:57:59.335416793Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-1][0m", "passed": "[32m[true][0m"}
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-1[0m[32m[1m"[0m
+	Total tests: [34m[1m1[0m
+	Total test passed: [34m[1m1[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m6.04 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:58:00.548449127Z 	[34mINFO[0m	proxy stopped...
+🐰 Keploy: 2025-11-06T11:58:01.110963002Z 	[34mINFO[0m	eBPF resources released successfully...
+🐰 Keploy: 2025-11-06T11:58:01.111586336Z 	[34mINFO[0m	Reloading hooks for test set	{"testSet": "test-set-2", "testSetIndex": 3, "totalTestSets": 4}
+🐰 Keploy: 2025-11-06T11:58:01.111801669Z 	[34mINFO[0m	setting up app	{"keployContainer": "keploy-v2"}
+🐰 Keploy: 2025-11-06T11:58:01.112162336Z 	[34mINFO[0m	trying to inject network:keploy-network to the keploy container
+🐰 Keploy: 2025-11-06T11:58:01.130205836Z 	[34mINFO[0m	Successfully injected network to the keploy container	{"Keploy container": "keploy-v2", "appNetwork": "keploy-network", "keploy container ip": "172.18.0.2"}
+🐰 Keploy: 2025-11-06T11:58:01.351439794Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "f65aee5a-4878-440b-942a-ca136857e7c9"}
+🐰 Keploy: 2025-11-06T11:58:02.039040961Z 	[34mINFO[0m	keploy initialized and probes added to the kernel.
+🐰 Keploy: 2025-11-06T11:58:02.424480878Z 	[34mINFO[0m	starting UDP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:58:02.424678878Z 	[34mINFO[0m	starting TCP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:58:02.424700045Z 	[34mINFO[0m	Keploy has taken control of the DNS resolution mechanism, your application may misbehave if you have provided wrong domain name in your application code.
+🐰 Keploy: 2025-11-06T11:58:02.42596742Z 	[34mINFO[0m	Proxy started at port:16789
+🐰 Keploy: 2025-11-06T11:58:02.426042878Z 	[34mINFO[0m	Successfully reloaded hooks for test set	{"testSet": "test-set-2", "newAppID": 0}
+🐰 Keploy: 2025-11-06T11:58:02.43181117Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-2][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:58:02.475218836Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+2025/11/06 11:58:03 API 1 (Caller) listening on :8080...
+🐰 Keploy: 2025-11-06T11:58:08.494529381Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+2025/11/06 11:58:08 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:08.512733381Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+🐰 Keploy: 2025-11-06T11:58:08.512958589Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-2][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+2025/11/06 11:58:08 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-2[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:08.517453839Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-2][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+🐰 Keploy: 2025-11-06T11:58:08.517704839Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-3][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+2025/11/06 11:58:08 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-3[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:08.518872339Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-3][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+🐰 Keploy: 2025-11-06T11:58:08.519187131Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-4][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-4[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:08.520833339Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-4][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:58:08 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+🐰 Keploy: 2025-11-06T11:58:08.520956256Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-5][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-5[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:08.523386589Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-5][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:58:08 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-2[0m[32m[1m"[0m
+	Total tests: [34m[1m5[0m
+	Total test passed: [34m[1m5[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m6.09 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:58:10.127022673Z 	[34mINFO[0m	proxy stopped...
+🐰 Keploy: 2025-11-06T11:58:10.755687549Z 	[34mINFO[0m	eBPF resources released successfully...
+🐰 Keploy: 2025-11-06T11:58:10.764614299Z 	[34mINFO[0m	Reloading hooks for test set	{"testSet": "test-set-3", "testSetIndex": 4, "totalTestSets": 4}
+🐰 Keploy: 2025-11-06T11:58:10.764735674Z 	[34mINFO[0m	setting up app	{"keployContainer": "keploy-v2"}
+🐰 Keploy: 2025-11-06T11:58:10.764873882Z 	[34mINFO[0m	trying to inject network:keploy-network to the keploy container
+🐰 Keploy: 2025-11-06T11:58:10.774252465Z 	[34mINFO[0m	Successfully injected network to the keploy container	{"Keploy container": "keploy-v2", "appNetwork": "keploy-network", "keploy container ip": "172.18.0.2"}
+🐰 Keploy: 2025-11-06T11:58:10.903988049Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "525f243a-c685-48c6-8810-c922108a165d"}
+🐰 Keploy: 2025-11-06T11:58:11.547378757Z 	[34mINFO[0m	keploy initialized and probes added to the kernel.
+🐰 Keploy: 2025-11-06T11:58:11.719772508Z 	[34mINFO[0m	starting UDP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:58:11.719792008Z 	[34mINFO[0m	starting TCP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:58:11.720046174Z 	[34mINFO[0m	Keploy has taken control of the DNS resolution mechanism, your application may misbehave if you have provided wrong domain name in your application code.
+🐰 Keploy: 2025-11-06T11:58:11.720128049Z 	[34mINFO[0m	Proxy started at port:16789
+🐰 Keploy: 2025-11-06T11:58:11.720200924Z 	[34mINFO[0m	Successfully reloaded hooks for test set	{"testSet": "test-set-3", "newAppID": 0}
+🐰 Keploy: 2025-11-06T11:58:11.720505466Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-3][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:58:11.721837924Z 	[33mWARN[0m	skipping empty testcase	{"testcase name": "test-5"}
+🐰 Keploy: 2025-11-06T11:58:11.724861424Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+2025/11/06 11:58:12 API 1 (Caller) listening on :8080...
+🐰 Keploy: 2025-11-06T11:58:17.74555576Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+2025/11/06 11:58:17 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:17.756453552Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+🐰 Keploy: 2025-11-06T11:58:17.75682651Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-2][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+2025/11/06 11:58:17 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-2[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:17.759059302Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-2][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+🐰 Keploy: 2025-11-06T11:58:17.75947851Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-3][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-3[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:17.760932469Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-3][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:58:17 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+🐰 Keploy: 2025-11-06T11:58:17.761314177Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-4][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-4[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:58:17.762225802Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-4][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:58:17 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-3[0m[32m[1m"[0m
+	Total tests: [34m[1m4[0m
+	Total test passed: [34m[1m4[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m6.04 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:58:18.929570803Z 	[33mWARN[0m	To enable storing mocks in cloud, please use --disableMockUpload=false flag or test:disableMockUpload:false in config file
+
+ <=========================================> 
+  COMPLETE TESTRUN SUMMARY. 
+	Total tests: [34m[1m11[0m
+	Total test passed: [34m[1m11[0m
+	Total test failed: [34m[1m0[0m
+	Total time taken: [32m[1m"[0m[32m24.23 s[0m[32m[1m"[0m
+
+	Test Suite Name		Total Test	Passed		Failed		Time Taken	
+
+	[32m[1m"[0m[32mtest-set-0[0m[32m[1m"[0m		[34m[1m1[0m		[34m[1m1[0m		[34m[1m0[0m		[32m[1m"[0m[32m6.05 s[0m[32m[1m"[0m
+	[32m[1m"[0m[32mtest-set-1[0m[32m[1m"[0m		[34m[1m1[0m		[34m[1m1[0m		[34m[1m0[0m		[32m[1m"[0m[32m6.04 s[0m[32m[1m"[0m
+	[32m[1m"[0m[32mtest-set-2[0m[32m[1m"[0m		[34m[1m5[0m		[34m[1m5[0m		[34m[1m0[0m		[32m[1m"[0m[32m6.09 s[0m[32m[1m"[0m
+	[32m[1m"[0m[32mtest-set-3[0m[32m[1m"[0m		[34m[1m4[0m		[34m[1m4[0m		[34m[1m0[0m		[32m[1m"[0m[32m6.04 s[0m[32m[1m"[0m
+<=========================================> 
+
+🐰 Keploy: 2025-11-06T11:58:18.943552011Z 	[34mINFO[0m	Uploading test report data to the server...
+🐰 Keploy: 2025-11-06T11:58:19.860216345Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "8c1be4f2-5a91-482a-b9fb-a5703f4f2f9f"}
+🐰 Keploy: 2025-11-06T11:58:20.363986428Z 	[34mINFO[0m	testReport uploaded successfully	{"testRunId": "test-run-2"}
+🐰 Keploy: 2025-11-06T11:58:20.364520012Z 	[34mINFO[0m	stopping Keploy	{"reason": "replay completed successfully"}
+🐰 Keploy: 2025-11-06T11:58:20.365654678Z 	[34mINFO[0m	proxy stopped...
+🐰 Keploy: 2025-11-06T11:58:20.943564095Z 	[34mINFO[0m	eBPF resources released successfully...
+🐰 Keploy: 2025-11-06T17:28:21.27703+05:30 	[34mINFO[0m	exiting the current process as the command is moved to docker

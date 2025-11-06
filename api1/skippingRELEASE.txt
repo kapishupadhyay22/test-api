@@ -1,0 +1,182 @@
+API key verified successfully!
+
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▒[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▀[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▌[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▌[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▀[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m▌[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m
+[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m▓[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m▌[0m[38;5;208m▓[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m
+[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▀[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m
+[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m▓[0m[38;5;226m▌[0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m
+[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m▓[0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202mE[0m[38;5;202mN[0m[38;5;202mT[0m[38;5;202mE[0m[38;5;202mR[0m[38;5;202mP[0m[38;5;202mR[0m[38;5;202mI[0m[38;5;202mS[0m[38;5;202mE[0m[38;5;202m [0m[38;5;202mE[0m[38;5;202mD[0m[38;5;202mI[0m[38;5;202mT[0m[38;5;202mI[0m[38;5;202mO[0m[38;5;202mN[0m
+
+Keploy Enterprise: allen-testing-v2
+
+🐰 Keploy: 2025-11-06T17:29:04.873191+05:30 	[34mINFO[0m	Starting keploy in docker with image	{"image:": "docker.io/keploy/enterprise:vallen-testing-v2"}
+🐰 Keploy: 2025-11-06T17:29:04.886147+05:30 	[34mINFO[0m	Starting keploy in docker with default context, as that is the current context.
+🐰 Keploy: 2025-11-06T17:29:04.891338+05:30 	[34mINFO[0m	volume already exists with the same options	{"volume": "debugfs"}
+API key verified successfully!
+🐰 Keploy: 2025-11-06T11:59:06.408955172Z 	[34mINFO[0m	detected that Keploy is running in a docker container
+🐰 Keploy: 2025-11-06T11:59:06.409523172Z 	[33mWARN[0m	buildDelay is set to 30, incase your docker container takes more time to build use --buildDelay to set custom delay
+🐰 Keploy: 2025-11-06T11:59:06.409740422Z 	[34mINFO[0m	Example usage: keploy record -c "docker-compose up --build" --buildDelay 35
+🐰 Keploy: 2025-11-06T11:59:06.410666463Z 	[33mWARN[0m	Delay is set to 5 seconds, incase your app takes more time to start use --delay to set custom delay
+🐰 Keploy: 2025-11-06T11:59:06.410903797Z 	[34mINFO[0m	Example usage: keploy test -c "docker run -p 8080:8080 --network myNetworkName myApplicationImageName" --delay 6
+🐰 Keploy: 2025-11-06T11:59:06.41431563Z 	[33mWARN[0m	failed to detect language, skipping coverage caluclation. please use --language to manually set the language
+🐰 Keploy: 2025-11-06T11:59:06.414487797Z 	[34mINFO[0m	setting up app	{"keployContainer": "keploy-v2"}
+🐰 Keploy: 2025-11-06T11:59:06.414660422Z 	[34mINFO[0m	trying to inject network:keploy-network to the keploy container
+🐰 Keploy: 2025-11-06T11:59:06.453126297Z 	[34mINFO[0m	Successfully injected network to the keploy container	{"Keploy container": "keploy-v2", "appNetwork": "keploy-network", "keploy container ip": "172.18.0.2"}
+🐰 Keploy: 2025-11-06T11:59:06.899687255Z 	[34mINFO[0m	keploy initialized and probes added to the kernel.
+🐰 Keploy: 2025-11-06T11:59:07.14450338Z 	[34mINFO[0m	starting UDP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:59:07.144749422Z 	[34mINFO[0m	starting TCP DNS server at addr :26789
+🐰 Keploy: 2025-11-06T11:59:07.147116172Z 	[34mINFO[0m	Keploy has taken control of the DNS resolution mechanism, your application may misbehave if you have provided wrong domain name in your application code.
+🐰 Keploy: 2025-11-06T11:59:07.147199547Z 	[34mINFO[0m	Proxy started at port:16789
+🐰 Keploy: 2025-11-06T11:59:07.147692297Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-0][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:59:07.149073172Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+2025/11/06 11:59:08 API 1 (Caller) listening on :8080...
+🐰 Keploy: 2025-11-06T11:59:13.16238805Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-0][0;25;0m"}
+2025/11/06 11:59:13 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:13.167568592Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-0][0m", "passed": "[32m[true][0m"}
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-0[0m[32m[1m"[0m
+	Total tests: [34m[1m1[0m
+	Total test passed: [34m[1m1[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m6.02 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:59:13.170202925Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-1][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:59:13.172894842Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+🐰 Keploy: 2025-11-06T11:59:13.5161038Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "d57d22a5-749f-49be-ba60-e7d4b8e80f88"}
+🐰 Keploy: 2025-11-06T11:59:14.1774398Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-1][0;25;0m"}
+2025/11/06 11:59:14 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:14.1784568Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-1][0m", "passed": "[32m[true][0m"}
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-1[0m[32m[1m"[0m
+	Total tests: [34m[1m1[0m
+	Total test passed: [34m[1m1[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m1.01 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:59:14.1796698Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-2][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:59:14.183445884Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+🐰 Keploy: 2025-11-06T11:59:15.014698842Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "05d4314e-f515-480d-888c-5b604fb2dea3"}
+🐰 Keploy: 2025-11-06T11:59:15.188592426Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:15.192540134Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:15 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+🐰 Keploy: 2025-11-06T11:59:15.192956468Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-2][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-2[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:15.195134426Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-2][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:15 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+🐰 Keploy: 2025-11-06T11:59:15.195439759Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-3][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-3[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:15.196959551Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-3][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:15 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+🐰 Keploy: 2025-11-06T11:59:15.197164593Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-4][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-4[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:15.199220509Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-4][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:15 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+🐰 Keploy: 2025-11-06T11:59:15.199438051Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-5][0;25;0m", "test set": "[38;5;208m[test-set-2][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-5[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:15.204238093Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-5][0m", "testset id": "[32m[test-set-2][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:15 API 1 (POST /api1/call-get) received data: some data for api 1. Will call API 2's GET route...
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-2[0m[32m[1m"[0m
+	Total tests: [34m[1m5[0m
+	Total test passed: [34m[1m5[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m1.02 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:59:15.209728843Z 	[34mINFO[0m	running	{"test-set": "[38;5;208m[test-set-3][0;25;0m", "attempt": 1}
+🐰 Keploy: 2025-11-06T11:59:15.212055301Z 	[33mWARN[0m	skipping empty testcase	{"testcase name": "test-5"}
+🐰 Keploy: 2025-11-06T11:59:15.216580718Z 	[34mINFO[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+🐰 Keploy: 2025-11-06T11:59:16.07680451Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "41b3866d-4655-4daf-9c38-3dd08b06837a"}
+🐰 Keploy: 2025-11-06T11:59:16.219434468Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-1][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-1[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:16.220921426Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-1][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:16 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+🐰 Keploy: 2025-11-06T11:59:16.221042385Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-2][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-2[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+2025/11/06 11:59:16 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+🐰 Keploy: 2025-11-06T11:59:16.222361176Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-2][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+🐰 Keploy: 2025-11-06T11:59:16.222485426Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-3][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-3[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:16.223655926Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-3][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:16 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+🐰 Keploy: 2025-11-06T11:59:16.223854926Z 	[34mINFO[0m	starting test for	{"test case": "[38;5;208m[test-4][0;25;0m", "test set": "[38;5;208m[test-set-3][0;25;0m"}
+Testrun passed for testcase with id: [32m[1m"[0m[32mtest-4[0m[32m[1m"[0m
+
+--------------------------------------------------------------------
+
+🐰 Keploy: 2025-11-06T11:59:16.22504301Z 	[34mINFO[0m	result	{"testcase id": "[32m[test-4][0m", "testset id": "[32m[test-set-3][0m", "passed": "[32m[true][0m"}
+2025/11/06 11:59:16 API 1 (GET /api1/call-post) received, will call API 2's POST route...
+
+ <=========================================> 
+  TESTRUN SUMMARY. For test-set: [32m[1m"[0m[32mtest-set-3[0m[32m[1m"[0m
+	Total tests: [34m[1m4[0m
+	Total test passed: [34m[1m4[0m
+	Total test failed: [34m[1m0[0m
+	Time Taken: [32m[1m"[0m[32m1.02 s[0m[32m[1m"[0m
+ <=========================================> 
+
+🐰 Keploy: 2025-11-06T11:59:17.096935802Z 	[34mINFO[0m	Event successfully sent to API server	{"ID": "598280e1-a88e-49b2-87ed-963fb6b9e9c6"}
+🐰 Keploy: 2025-11-06T11:59:17.411044344Z 	[33mWARN[0m	To enable storing mocks in cloud, please use --disableMockUpload=false flag or test:disableMockUpload:false in config file
+
+ <=========================================> 
+  COMPLETE TESTRUN SUMMARY. 
+	Total tests: [34m[1m11[0m
+	Total test passed: [34m[1m11[0m
+	Total test failed: [34m[1m0[0m
+	Total time taken: [32m[1m"[0m[32m9.07 s[0m[32m[1m"[0m
+
+	Test Suite Name		Total Test	Passed		Failed		Time Taken	
+
+	[32m[1m"[0m[32mtest-set-0[0m[32m[1m"[0m		[34m[1m1[0m		[34m[1m1[0m		[34m[1m0[0m		[32m[1m"[0m[32m6.02 s[0m[32m[1m"[0m
+	[32m[1m"[0m[32mtest-set-1[0m[32m[1m"[0m		[34m[1m1[0m		[34m[1m1[0m		[34m[1m0[0m		[32m[1m"[0m[32m1.01 s[0m[32m[1m"[0m
+	[32m[1m"[0m[32mtest-set-2[0m[32m[1m"[0m		[34m[1m5[0m		[34m[1m5[0m		[34m[1m0[0m		[32m[1m"[0m[32m1.02 s[0m[32m[1m"[0m
+	[32m[1m"[0m[32mtest-set-3[0m[32m[1m"[0m		[34m[1m4[0m		[34m[1m4[0m		[34m[1m0[0m		[32m[1m"[0m[32m1.02 s[0m[32m[1m"[0m
+<=========================================> 
+
+🐰 Keploy: 2025-11-06T11:59:17.418097427Z 	[34mINFO[0m	Uploading test report data to the server...
+🐰 Keploy: 2025-11-06T11:59:18.737308761Z 	[34mINFO[0m	testReport uploaded successfully	{"testRunId": "test-run-3"}
+🐰 Keploy: 2025-11-06T11:59:18.737894094Z 	[34mINFO[0m	stopping Keploy	{"reason": "replay completed successfully"}
+🐰 Keploy: 2025-11-06T11:59:18.738880928Z 	[34mINFO[0m	proxy stopped...
+🐰 Keploy: 2025-11-06T11:59:19.388859511Z 	[34mINFO[0m	eBPF resources released successfully...
+🐰 Keploy: 2025-11-06T17:29:19.692162+05:30 	[34mINFO[0m	exiting the current process as the command is moved to docker
